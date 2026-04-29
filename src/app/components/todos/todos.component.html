@@ -1,0 +1,23 @@
+<main class="main">
+    <input type = "text" placeholder="Enter a new task..." [(ngModel)]="newTask">
+    <button (click)="addTask()">Add Task</button>
+<br/><br/>
+    <form>
+      <label for="filter">Filter Tasks: </label>
+      <input type="text" id="filter" 
+              placeholder="Search tasks..." 
+              [(ngModel)]="searchTerm" 
+              name="searchTerm"
+      />
+    </form>
+  
+    <ul>
+       <li *ngFor= "let todoItem of todoItems | filterTodos: searchTerm; let i= index">
+        <input type = "checkbox" (change) = "toggleCompleted(todoItem.id)" [checked]= "todoItem.completed"/>
+        <span [class.completed] = "todoItem.completed">{{todoItem.title}}</span>
+        <button (click)="deleteTask(todoItem.id)">Delete</button>
+      </li>
+    </ul>
+
+  </main>
+  

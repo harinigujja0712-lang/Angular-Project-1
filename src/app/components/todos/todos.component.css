@@ -1,0 +1,125 @@
+/* ── Reset & Base ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 60px 16px;
+  }
+  
+  /* ── Main Container ── */
+  .main {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto; 
+  }
+  
+  /* ── Input & Button Row ── */
+  .main input[type="text"] {
+    width: 72%;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .main input[type="text"]:focus {
+    border-color: #6366f1;
+  }
+  
+  .main > button {
+    width: 26%;
+    margin-left: 2%;
+    padding: 10px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .main > button:hover {
+    background-color: #4f46e5;
+  }
+  
+  /* ── List ── */
+  ul {
+    list-style: none;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  /* ── List Item ── */
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px 14px;
+    transition: box-shadow 0.2s;
+  }
+  
+  li:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* ── Checkbox ── */
+  li input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #6366f1;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  
+  /* ── Task Text ── */
+  li span {
+    flex: 1;
+    font-size: 15px;
+    color: #111827;
+    transition: color 0.2s;
+  }
+  
+  /* ── Strike-through when completed ── */
+  li span.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+    opacity: 0.8;
+  }
+  
+  /* ── Delete Button ── */
+  li button {
+    padding: 5px 12px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+  }
+  
+  li button:hover {
+    background-color: #dc2626;
+  }
